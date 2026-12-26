@@ -11,7 +11,7 @@ class DatabaseSeeder extends Seeder
         $this->call([
             StudentSeeder::class,
             LaporanSeeder::class,
-            SmartTrafficSeeder::class,
+            LokalKoneksiSeeder::class,
         ]);
     }
 }

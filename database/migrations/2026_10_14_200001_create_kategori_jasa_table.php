@@ -7,17 +7,17 @@ use Illuminate\Support\Facades\Schema;
 return new class extends Migration {
     public function up(): void
     {
-        Schema::create('kategori_lalu_lintas', function (Blueprint $table) {
+        Schema::create('kategori_jasa', function (Blueprint $table) {
             $table->id();
             $table->string('nama_kategori')->unique();
             $table->text('deskripsi')->nullable();
-            $table->string('tingkat_urgensi');
+            $table->string('tingkat_prioritas');
             $table->timestamps();
         });
     }
 
     public function down(): void
     {
-        Schema::dropIfExists('kategori_lalu_lintas');
+        Schema::dropIfExists('kategori_jasa');
     }
 };
